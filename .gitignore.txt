@@ -1,0 +1,8 @@
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+*.user
+*.filters
+*.aps
+record.dat
